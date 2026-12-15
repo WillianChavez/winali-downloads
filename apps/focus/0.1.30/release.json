@@ -1,0 +1,20 @@
+﻿{
+    "schemaVersion":  1,
+    "packageName":  "io.github.willianchavez.focus",
+    "release":  {
+                    "versionCode":  1030,
+                    "versionName":  "0.1.30",
+                    "minSdk":  26,
+                    "architectures":  [
+                                          "arm64-v8a",
+                                          "armeabi-v7a",
+                                          "x86",
+                                          "x86_64"
+                                      ],
+                    "url":  "https://willianchavez.github.io/winali-downloads/apps/focus/0.1.30/focus.apk",
+                    "size":  2175233,
+                    "sha256":  "1b943975e49be1f2c35451f2cd03909c93908ee2c0d2524e861422c9d127e101",
+                    "certificateSha256":  "07de6d42b81a25759173f18484cbd800c4b2fe63914a4acd9d7d84ab21f9cadc",
+                    "changelog":  "# Focus 0.1.30\n\n- Notas y la ventana flotante separan Hábitos y Tareas en dos grupos que se pueden plegar.\n- De cada objetivo de GroWup solo se muestra la primera tarea pendiente; al completarla aparece la siguiente."
+                }
+}
